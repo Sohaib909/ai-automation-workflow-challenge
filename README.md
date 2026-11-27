@@ -1,6 +1,6 @@
 # CerealBox AI Studio (prototype)
 
-Prepared by **Sohaib Ahmed** for the CerealBox Agency AI Automation & Creative Workflow Challenge.
+Prepared by **Sohaib Ahmed** for the CerealBox Agency AI Automation & Creative Workflow Challenge
 
 Prototype for the **CerealBox Agency AI Automation & Creative Workflow Challenge**. It covers two things:
 
